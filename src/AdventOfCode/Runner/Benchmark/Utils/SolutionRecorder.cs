@@ -11,7 +11,7 @@ namespace AdventOfCode.Runner.Benchmark.Utils;
 /// </summary>
 public static class SolutionRecorder
 {
-    private static readonly char[] _replaceChars = [..Path.GetInvalidFileNameChars(), ..new[] { ' ', ':' }];
+    private static readonly char[] _replaceChars = [..Path.GetInvalidFileNameChars(), ' ', ':'];
 
     public static void SaveAnswer(BaseSolution solution, RunMode runMode, object answer) =>
         File.WriteAllText(FilePath(solution, runMode), answer.ToString());

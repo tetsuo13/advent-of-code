@@ -30,7 +30,7 @@ public static class SolutionFinder
     {
         var solutions = new List<BaseSolution>();
         var inputFiles = Directory.GetFiles(CurrentPath, InputFileName, SearchOption.AllDirectories)
-            .OrderBy(x => x);
+            .OrderBy(x => x, StringComparer.InvariantCultureIgnoreCase);
 
         foreach (var input in inputFiles)
         {

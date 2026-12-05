@@ -53,7 +53,7 @@ public class Solution : BaseSolution
 
     private static List<int> CorrectOrder(Dictionary<int, List<int>> pageOrderingRules, List<int> pageNumbers)
     {
-        var errors = false;
+        bool errors;
 
         // Keep making corrections until there aren't anymore to be made.
         do

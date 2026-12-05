@@ -56,7 +56,7 @@ public class Solution : BaseSolution
         foreach (var rule in workflow)
         {
             // No other rules match the part.
-            if (rule.Category == default)
+            if (rule.Category == 0)
             {
                 return rule.Destination;
             }
@@ -66,8 +66,6 @@ public class Solution : BaseSolution
             switch (rule.Op)
             {
                 case '<' when partRating < rule.Rating:
-                    return rule.Destination;
-
                 case '>' when partRating > rule.Rating:
                     return rule.Destination;
             }

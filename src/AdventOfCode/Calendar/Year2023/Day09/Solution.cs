@@ -21,11 +21,8 @@ public class Solution : BaseSolution
     private static int SumExtrapolatedValues(IEnumerable<List<int>> histories, bool backwards)
     {
         return histories
-            .Select(sequence =>
-            {
-                return (backwards ? sequence.First() : sequence.Last()) +
-                    GetNextInSequence(sequence, backwards);
-            })
+            .Select(sequence => (backwards ? sequence.First() : sequence.Last()) +
+                                GetNextInSequence(sequence, backwards))
             .Sum();
     }
 
